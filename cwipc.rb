@@ -1,9 +1,8 @@
 class Cwipc < Formula
   desc "CWI point cloud software suite"
   homepage "https://github.com/cwi-dis/cwipc"
-  # url "https://github.com/cwi-dis/cwipc/releases/download/v8.0.0/cwipc-fullsource-v8.0.0.tar.gz"
-  url "https://github.com/cwi-dis/cwipc/archive/refs/tags/v8.3.0.tar.gz"
-  sha256 "b8c288ddf28ac7e3fdcaaf89739b7b2d7f9ca50544d70fccd1151fc70e6a661e"
+  url "https://github.com/cwi-dis/cwipc/archive/refs/tags/v8.3.1.tar.gz"
+  sha256 "b03a729170fc3fdcc26c14b44c844b4136e4a9735d9c3ca57ee4a8a94785b3fe"
   license "MIT"
   revision 1
   head "https://github.com/cwi-dis/cwipc.git", branch: "master"
